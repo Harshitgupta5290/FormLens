@@ -1,0 +1,8 @@
+/* content.css — Injected styles for field highlighting */
+
+.formlens-highlight {
+  outline: 3px solid #4F8CFF !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 6px rgba(79, 140, 255, 0.25) !important;
+  transition: outline 0.2s ease, box-shadow 0.2s ease !important;
+}

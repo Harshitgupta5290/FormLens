@@ -1,0 +1,30 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node (if any tooling is added later)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build output (if a build step is added)
+dist/
+build/
+
+# Packed extension artifact
+*.crx
+*.zip
+
+# Environment / secrets
+.env
+.env.local
